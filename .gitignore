@@ -1,5 +1,0 @@
-*.db*
-*.sqlite*
-.vs/
-bin/
-obj/
